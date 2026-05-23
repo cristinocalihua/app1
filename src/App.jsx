@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
-import 'bootstrap/dist/css/bootstrap.min.css';
 import SidebarForm from "./components/SidebarForm";
 import TablaConsultas from "./components/TablaConsultas";
 import './App.css'
 import { db } from './firebaseConfig';
 import { collection, addDoc, getDocs } from "firebase/firestore";
 
+import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 
 /** 
